@@ -1,0 +1,383 @@
+<html>
+<head>
+<title>TestNG:  Restaurant Website Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Restaurant Website Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>13/4/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Dec 21 00:01:41 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>5 seconds (5808 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyIncorrectTitle()'><b>verifyIncorrectTitle</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantHomePageTest</td>
+<td><div><pre>java.lang.AssertionError: expected [Hotel Management System] but found [FoodieHub Restaurant]
+	at com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyIncorrectTitle(RestaurantHomePageTest.java:62)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1570470538", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1570470538'><pre>java.lang.AssertionError: expected [Hotel Management System] but found [FoodieHub Restaurant]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyIncorrectTitle(RestaurantHomePageTest.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantHomePageTest@359f7cdf</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.LoginTest.invalidLogin()'><b>invalidLogin</b><br>Test class: com.Restaurant.RestaurantTests.LoginTest</td>
+<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=159.0.4402.72)
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, clickElement {id=f.35E610AC3D99B6961D900213AA9CBFB9.d.FBF9D32F6FB7EF61CC915A03321B7964.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (4a717ad9d05534f408679213ee592f3b)] -&gt; id: loginBtn]
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.Restaurant.RestaurantTests.LoginTest.invalidLogin(LoginTest.java:71)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace107994825", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace107994825'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=159.0.4402.72)
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, clickElement {id=f.35E610AC3D99B6961D900213AA9CBFB9.d.FBF9D32F6FB7EF61CC915A03321B7964.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (4a717ad9d05534f408679213ee592f3b)] -&gt; id: loginBtn]
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.Restaurant.RestaurantTests.LoginTest.invalidLogin(LoginTest.java:71)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.LoginTest@2e005c4b</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyRemoveFoodFromCart()'><b>verifyRemoveFoodFromCart</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td>
+<td><div><pre>java.lang.AssertionError: Incorrect remove cart result expected [true] but found [false]
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyRemoveFoodFromCart(RestaurantEndToEndTest.java:261)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace873175411", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace873175411'><pre>java.lang.AssertionError: Incorrect remove cart result expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyRemoveFoodFromCart(RestaurantEndToEndTest.java:261)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantEndToEndTest@4f6ee6e4</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyClearCart()'><b>verifyClearCart</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[text()=&apos;Clear Cart&apos;]&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.72)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, findElement {value=//button[text()=&apos;Clear Cart&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyClearCart(RestaurantEndToEndTest.java:284)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace926859124", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace926859124'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[text()=&apos;Clear Cart&apos;]&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.72)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, findElement {value=//button[text()=&apos;Clear Cart&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyClearCart(RestaurantEndToEndTest.java:284)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantEndToEndTest@4f6ee6e4</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyURL()'><b>verifyURL</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantHomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantHomePageTest@359f7cdf</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.FoodMenuTest.verifyFoodInformation()'><b>verifyFoodInformation</b><br>Test class: com.Restaurant.RestaurantTests.FoodMenuTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.FoodMenuTest@1fa268de</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyHomeSection()'><b>verifyHomeSection</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantHomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantHomePageTest@359f7cdf</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyAddMultipleFoodToCart()'><b>verifyAddMultipleFoodToCart</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantEndToEndTest@4f6ee6e4</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.FoodMenuTest.verifyFoodPrices()'><b>verifyFoodPrices</b><br>Test class: com.Restaurant.RestaurantTests.FoodMenuTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.FoodMenuTest@1fa268de</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.FoodMenuTest.verifyAddToCartButtons()'><b>verifyAddToCartButtons</b><br>Test class: com.Restaurant.RestaurantTests.FoodMenuTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.FoodMenuTest@1fa268de</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyAddSingleFoodToCart()'><b>verifyAddSingleFoodToCart</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantEndToEndTest@4f6ee6e4</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyTitle()'><b>verifyTitle</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantHomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantHomePageTest@359f7cdf</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.LoginTest.loginSuccessfully()'><b>loginSuccessfully</b><br>Test class: com.Restaurant.RestaurantTests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.LoginTest@2e005c4b</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.LoginTest.verifyLoginButton()'><b>verifyLoginButton</b><br>Test class: com.Restaurant.RestaurantTests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.LoginTest@2e005c4b</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.FoodMenuTest.verifyFoodCards()'><b>verifyFoodCards</b><br>Test class: com.Restaurant.RestaurantTests.FoodMenuTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.FoodMenuTest@1fa268de</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyFoodMenu()'><b>verifyFoodMenu</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantHomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantHomePageTest@359f7cdf</td></tr>
+<tr>
+<td title='com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyCartTotal()'><b>verifyCartTotal</b><br>Test class: com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td>
+<td></td>
+<td>0</td>
+<td>com.Restaurant.RestaurantTests.RestaurantEndToEndTest@4f6ee6e4</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Restaurant Automation Testing">
+
+    <test name="Restaurant Website Tests">
+
+        <classes>
+
+			
+			
+			<class name="com.Restaurant.RestaurantTests.LoginTest"/>
+
+            <class name="com.Restaurant.RestaurantTests.RestaurantHomePageTest"/>
+            
+            <class name="com.Restaurant.RestaurantTests.FoodMenuTest"/>
+
+            <!--class name="com.Restaurant.RestaurantTests.CustomerDetailsTest"/-->
+
+            <class name="com.Restaurant.RestaurantTests.RestaurantEndToEndTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

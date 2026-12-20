@@ -1,0 +1,82 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Restaurant Automation Testing</th></tr>
+<tr><td><a href="#t0">Restaurant Website Tests</a></td><td class="num">13</td><td class="num">0</td><td class="num">0</td><td class="num attn">4</td><td class="num">5,808</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Restaurant Automation Testing</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Restaurant Website Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.Restaurant.RestaurantTests.LoginTest</td><td><a href="#m0">invalidLogin</a></td><td rowspan="1">1797791502171</td><td rowspan="1">88</td></tr><tr class="failedodd"><td rowspan="2">com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td><td><a href="#m1">verifyClearCart</a></td><td rowspan="1">1797791506591</td><td rowspan="1">286</td></tr><tr class="failedodd"><td><a href="#m2">verifyRemoveFoodFromCart</a></td><td rowspan="1">1797791505759</td><td rowspan="1">407</td></tr><tr class="failedeven"><td rowspan="1">com.Restaurant.RestaurantTests.RestaurantHomePageTest</td><td><a href="#m3">verifyIncorrectTitle</a></td><td rowspan="1">1797791502399</td><td rowspan="1">27</td></tr><tr><th colspan="4">Restaurant Website Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">com.Restaurant.RestaurantTests.FoodMenuTest</td><td><a href="#m4">verifyAddToCartButtons</a></td><td rowspan="1">1797791502615</td><td rowspan="1">29</td></tr><tr class="passedeven"><td><a href="#m5">verifyFoodCards</a></td><td rowspan="1">1797791502430</td><td rowspan="1">19</td></tr><tr class="passedeven"><td><a href="#m6">verifyFoodInformation</a></td><td rowspan="1">1797791502457</td><td rowspan="1">120</td></tr><tr class="passedeven"><td><a href="#m7">verifyFoodPrices</a></td><td rowspan="1">1797791502584</td><td rowspan="1">26</td></tr><tr class="passedodd"><td rowspan="2">com.Restaurant.RestaurantTests.LoginTest</td><td><a href="#m8">loginSuccessfully</a></td><td rowspan="1">1797791501254</td><td rowspan="1">906</td></tr><tr class="passedodd"><td><a href="#m9">verifyLoginButton</a></td><td rowspan="1">1797791501156</td><td rowspan="1">86</td></tr><tr class="passedeven"><td rowspan="3">com.Restaurant.RestaurantTests.RestaurantEndToEndTest</td><td><a href="#m10">verifyAddMultipleFoodToCart</a></td><td rowspan="1">1797791504016</td><td rowspan="1">594</td></tr><tr class="passedeven"><td><a href="#m11">verifyAddSingleFoodToCart</a></td><td rowspan="1">1797791503202</td><td rowspan="1">293</td></tr><tr class="passedeven"><td><a href="#m12">verifyCartTotal</a></td><td rowspan="1">1797791504944</td><td rowspan="1">369</td></tr><tr class="passedodd"><td rowspan="4">com.Restaurant.RestaurantTests.RestaurantHomePageTest</td><td><a href="#m13">verifyFoodMenu</a></td><td rowspan="1">1797791502365</td><td rowspan="1">27</td></tr><tr class="passedodd"><td><a href="#m14">verifyHomeSection</a></td><td rowspan="1">1797791502324</td><td rowspan="1">36</td></tr><tr class="passedodd"><td><a href="#m15">verifyTitle</a></td><td rowspan="1">1797791502273</td><td rowspan="1">23</td></tr><tr class="passedodd"><td><a href="#m16">verifyURL</a></td><td rowspan="1">1797791502302</td><td rowspan="1">16</td></tr></tbody>
+</table>
+<h2>Restaurant Website Tests</h2><h3 id="m0">com.Restaurant.RestaurantTests.LoginTest#invalidLogin</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=159.0.4402.72)
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, clickElement {id=f.35E610AC3D99B6961D900213AA9CBFB9.d.FBF9D32F6FB7EF61CC915A03321B7964.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (4a717ad9d05534f408679213ee592f3b)] -&gt; id: loginBtn]
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.Restaurant.RestaurantTests.LoginTest.invalidLogin(LoginTest.java:71)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.Restaurant.RestaurantTests.RestaurantEndToEndTest#verifyClearCart</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[text()=&apos;Clear Cart&apos;]&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.72)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, findElement {value=//button[text()=&apos;Clear Cart&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyClearCart(RestaurantEndToEndTest.java:284)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.Restaurant.RestaurantTests.RestaurantEndToEndTest#verifyRemoveFoodFromCart</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Incorrect remove cart result expected [true] but found [false]
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyRemoveFoodFromCart(RestaurantEndToEndTest.java:261)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.Restaurant.RestaurantTests.RestaurantHomePageTest#verifyIncorrectTitle</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [Hotel Management System] but found [FoodieHub Restaurant]
+	at com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyIncorrectTitle(RestaurantHomePageTest.java:62)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.Restaurant.RestaurantTests.FoodMenuTest#verifyAddToCartButtons</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.Restaurant.RestaurantTests.FoodMenuTest#verifyFoodCards</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.Restaurant.RestaurantTests.FoodMenuTest#verifyFoodInformation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.Restaurant.RestaurantTests.FoodMenuTest#verifyFoodPrices</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.Restaurant.RestaurantTests.LoginTest#loginSuccessfully</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.Restaurant.RestaurantTests.LoginTest#verifyLoginButton</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.Restaurant.RestaurantTests.RestaurantEndToEndTest#verifyAddMultipleFoodToCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.Restaurant.RestaurantTests.RestaurantEndToEndTest#verifyAddSingleFoodToCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.Restaurant.RestaurantTests.RestaurantEndToEndTest#verifyCartTotal</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.Restaurant.RestaurantTests.RestaurantHomePageTest#verifyFoodMenu</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.Restaurant.RestaurantTests.RestaurantHomePageTest#verifyHomeSection</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.Restaurant.RestaurantTests.RestaurantHomePageTest#verifyTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.Restaurant.RestaurantTests.RestaurantHomePageTest#verifyURL</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

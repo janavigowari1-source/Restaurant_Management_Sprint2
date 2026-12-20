@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 4 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Restaurant_Automation_Testing" class="navigator-link">
+              <span class="suite-name border-failed">Restaurant Automation Testing</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span>C:\Users\Janavi Gowari\eclipse-workspace\RestaurantTests\src\test\java\Restaurant.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Restaurant_Automation_Testing" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">17 methods, 4 failed,   13 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Restaurant_Automation_Testing" class="hide-methods failed suite-Restaurant_Automation_Testing"> (hide)</a> <!-- hide-methods failed suite-Restaurant_Automation_Testing -->
+                      <a href="#" panel-name="suite-Restaurant_Automation_Testing" class="show-methods failed suite-Restaurant_Automation_Testing"> (show)</a> <!-- show-methods failed suite-Restaurant_Automation_Testing -->
+                    </span>
+                    <div class="method-list-content failed suite-Restaurant_Automation_Testing">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.LoginTest" class="method navigator-link" hash-for-method="invalidLogin">invalidLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantEndToEndTest" class="method navigator-link" hash-for-method="verifyClearCart">verifyClearCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantHomePageTest" class="method navigator-link" hash-for-method="verifyIncorrectTitle">verifyIncorrectTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantEndToEndTest" class="method navigator-link" hash-for-method="verifyRemoveFoodFromCart">verifyRemoveFoodFromCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Restaurant_Automation_Testing -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Restaurant_Automation_Testing" class="hide-methods passed suite-Restaurant_Automation_Testing"> (hide)</a> <!-- hide-methods passed suite-Restaurant_Automation_Testing -->
+                      <a href="#" panel-name="suite-Restaurant_Automation_Testing" class="show-methods passed suite-Restaurant_Automation_Testing"> (show)</a> <!-- show-methods passed suite-Restaurant_Automation_Testing -->
+                    </span>
+                    <div class="method-list-content passed suite-Restaurant_Automation_Testing">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.LoginTest" class="method navigator-link" hash-for-method="loginSuccessfully">loginSuccessfully</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantEndToEndTest" class="method navigator-link" hash-for-method="verifyAddMultipleFoodToCart">verifyAddMultipleFoodToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantEndToEndTest" class="method navigator-link" hash-for-method="verifyAddSingleFoodToCart">verifyAddSingleFoodToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.FoodMenuTest" class="method navigator-link" hash-for-method="verifyAddToCartButtons">verifyAddToCartButtons</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantEndToEndTest" class="method navigator-link" hash-for-method="verifyCartTotal">verifyCartTotal</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.FoodMenuTest" class="method navigator-link" hash-for-method="verifyFoodCards">verifyFoodCards</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.FoodMenuTest" class="method navigator-link" hash-for-method="verifyFoodInformation">verifyFoodInformation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantHomePageTest" class="method navigator-link" hash-for-method="verifyFoodMenu">verifyFoodMenu</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.FoodMenuTest" class="method navigator-link" hash-for-method="verifyFoodPrices">verifyFoodPrices</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantHomePageTest" class="method navigator-link" hash-for-method="verifyHomeSection">verifyHomeSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.LoginTest" class="method navigator-link" hash-for-method="verifyLoginButton">verifyLoginButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantHomePageTest" class="method navigator-link" hash-for-method="verifyTitle">verifyTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Restaurant_Automation_Testing" title="com.Restaurant.RestaurantTests.RestaurantHomePageTest" class="method navigator-link" hash-for-method="verifyURL">verifyURL</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Restaurant_Automation_Testing -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Restaurant_Automation_Testing" class="panel Restaurant_Automation_Testing">
+          <div class="suite-Restaurant_Automation_Testing-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.RestaurantEndToEndTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyClearCart">
+                  </a> <!-- verifyClearCart -->
+                  <span class="method-name">verifyClearCart</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[text()=&apos;Clear Cart&apos;]&quot;}
+  (Session info: MicrosoftEdge=159.0.4402.72)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, findElement {value=//button[text()=&apos;Clear Cart&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyClearCart(RestaurantEndToEndTest.java:284)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyRemoveFoodFromCart">
+                  </a> <!-- verifyRemoveFoodFromCart -->
+                  <span class="method-name">verifyRemoveFoodFromCart</span>
+                  <div class="stack-trace">java.lang.AssertionError: Incorrect remove cart result expected [true] but found [false]
+	at com.Restaurant.RestaurantTests.RestaurantEndToEndTest.verifyRemoveFoodFromCart(RestaurantEndToEndTest.java:261)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-failed -->
+          <div class="suite-Restaurant_Automation_Testing-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.RestaurantHomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyIncorrectTitle">
+                  </a> <!-- verifyIncorrectTitle -->
+                  <span class="method-name">verifyIncorrectTitle</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [Hotel Management System] but found [FoodieHub Restaurant]
+	at com.Restaurant.RestaurantTests.RestaurantHomePageTest.verifyIncorrectTitle(RestaurantHomePageTest.java:62)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-failed -->
+          <div class="suite-Restaurant_Automation_Testing-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="invalidLogin">
+                  </a> <!-- invalidLogin -->
+                  <span class="method-name">invalidLogin</span>
+                  <div class="stack-trace">org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=159.0.4402.72)
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4a717ad9d05534f408679213ee592f3b, clickElement {id=f.35E610AC3D99B6961D900213AA9CBFB9.d.FBF9D32F6FB7EF61CC915A03321B7964.e.8}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.72, fedcm:accounts: true, goog:processID: 31708, ms:edgeOptions: {debuggerAddress: localhost:64309}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\JANAVI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64309/devtoo..., se:cdpVersion: 159.0.4402.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (4a717ad9d05534f408679213ee592f3b)] -&gt; id: loginBtn]
+Session ID: 4a717ad9d05534f408679213ee592f3b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.Restaurant.RestaurantTests.LoginTest.invalidLogin(LoginTest.java:71)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-failed -->
+          <div class="suite-Restaurant_Automation_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.RestaurantEndToEndTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddMultipleFoodToCart">
+                  </a> <!-- verifyAddMultipleFoodToCart -->
+                  <span class="method-name">verifyAddMultipleFoodToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddSingleFoodToCart">
+                  </a> <!-- verifyAddSingleFoodToCart -->
+                  <span class="method-name">verifyAddSingleFoodToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartTotal">
+                  </a> <!-- verifyCartTotal -->
+                  <span class="method-name">verifyCartTotal</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-passed -->
+          <div class="suite-Restaurant_Automation_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.FoodMenuTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddToCartButtons">
+                  </a> <!-- verifyAddToCartButtons -->
+                  <span class="method-name">verifyAddToCartButtons</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFoodCards">
+                  </a> <!-- verifyFoodCards -->
+                  <span class="method-name">verifyFoodCards</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFoodInformation">
+                  </a> <!-- verifyFoodInformation -->
+                  <span class="method-name">verifyFoodInformation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFoodPrices">
+                  </a> <!-- verifyFoodPrices -->
+                  <span class="method-name">verifyFoodPrices</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-passed -->
+          <div class="suite-Restaurant_Automation_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.RestaurantHomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFoodMenu">
+                  </a> <!-- verifyFoodMenu -->
+                  <span class="method-name">verifyFoodMenu</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomeSection">
+                  </a> <!-- verifyHomeSection -->
+                  <span class="method-name">verifyHomeSection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTitle">
+                  </a> <!-- verifyTitle -->
+                  <span class="method-name">verifyTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyURL">
+                  </a> <!-- verifyURL -->
+                  <span class="method-name">verifyURL</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-passed -->
+          <div class="suite-Restaurant_Automation_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Restaurant.RestaurantTests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginSuccessfully">
+                  </a> <!-- loginSuccessfully -->
+                  <span class="method-name">loginSuccessfully</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginButton">
+                  </a> <!-- verifyLoginButton -->
+                  <span class="method-name">verifyLoginButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Restaurant_Automation_Testing-class-passed -->
+        </div> <!-- panel Restaurant_Automation_Testing -->
+        <div panel-name="test-xml-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Janavi Gowari\eclipse-workspace\RestaurantTests\src\test\java\Restaurant.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Restaurant Automation Testing&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Restaurant Website Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.Restaurant.RestaurantTests.LoginTest&quot;/&gt;
+      &lt;class name=&quot;com.Restaurant.RestaurantTests.RestaurantHomePageTest&quot;/&gt;
+      &lt;class name=&quot;com.Restaurant.RestaurantTests.FoodMenuTest&quot;/&gt;
+      &lt;class name=&quot;com.Restaurant.RestaurantTests.RestaurantEndToEndTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Restaurant Website Tests --&gt;
+&lt;/suite&gt; &lt;!-- Restaurant Automation Testing --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Restaurant Automation Testing</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Restaurant Website Tests (4 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Restaurant Automation Testing</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Restaurant Automation Testing</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Restaurant_Automation_Testing');
+function tableData_Restaurant_Automation_Testing() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(17);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'loginSuccessfully')
+data.setCell(0, 2, 'com.Restaurant.RestaurantTests.LoginTest')
+data.setCell(0, 3, 906);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyAddMultipleFoodToCart')
+data.setCell(1, 2, 'com.Restaurant.RestaurantTests.RestaurantEndToEndTest')
+data.setCell(1, 3, 594);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyRemoveFoodFromCart')
+data.setCell(2, 2, 'com.Restaurant.RestaurantTests.RestaurantEndToEndTest')
+data.setCell(2, 3, 407);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyCartTotal')
+data.setCell(3, 2, 'com.Restaurant.RestaurantTests.RestaurantEndToEndTest')
+data.setCell(3, 3, 369);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyAddSingleFoodToCart')
+data.setCell(4, 2, 'com.Restaurant.RestaurantTests.RestaurantEndToEndTest')
+data.setCell(4, 3, 293);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyClearCart')
+data.setCell(5, 2, 'com.Restaurant.RestaurantTests.RestaurantEndToEndTest')
+data.setCell(5, 3, 286);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyFoodInformation')
+data.setCell(6, 2, 'com.Restaurant.RestaurantTests.FoodMenuTest')
+data.setCell(6, 3, 120);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'invalidLogin')
+data.setCell(7, 2, 'com.Restaurant.RestaurantTests.LoginTest')
+data.setCell(7, 3, 88);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyLoginButton')
+data.setCell(8, 2, 'com.Restaurant.RestaurantTests.LoginTest')
+data.setCell(8, 3, 86);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyHomeSection')
+data.setCell(9, 2, 'com.Restaurant.RestaurantTests.RestaurantHomePageTest')
+data.setCell(9, 3, 36);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyAddToCartButtons')
+data.setCell(10, 2, 'com.Restaurant.RestaurantTests.FoodMenuTest')
+data.setCell(10, 3, 29);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyFoodMenu')
+data.setCell(11, 2, 'com.Restaurant.RestaurantTests.RestaurantHomePageTest')
+data.setCell(11, 3, 27);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyIncorrectTitle')
+data.setCell(12, 2, 'com.Restaurant.RestaurantTests.RestaurantHomePageTest')
+data.setCell(12, 3, 27);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyFoodPrices')
+data.setCell(13, 2, 'com.Restaurant.RestaurantTests.FoodMenuTest')
+data.setCell(13, 3, 26);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyTitle')
+data.setCell(14, 2, 'com.Restaurant.RestaurantTests.RestaurantHomePageTest')
+data.setCell(14, 3, 23);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyFoodCards')
+data.setCell(15, 2, 'com.Restaurant.RestaurantTests.FoodMenuTest')
+data.setCell(15, 3, 19);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyURL')
+data.setCell(16, 2, 'com.Restaurant.RestaurantTests.RestaurantHomePageTest')
+data.setCell(16, 3, 16);
+window.suiteTableData['Restaurant_Automation_Testing']= { tableData: data, tableDiv: 'times-div-Restaurant_Automation_Testing'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 3 seconds</span>
+              <div id="times-div-Restaurant_Automation_Testing">
+              </div> <!-- times-div-Restaurant_Automation_Testing -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Restaurant Automation Testing</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">6 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.Restaurant.RestaurantTests.RestaurantEndToEndTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">close</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.Restaurant.RestaurantTests.FoodMenuTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">close</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.Restaurant.RestaurantTests.RestaurantHomePageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">close</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Restaurant_Automation_Testing" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Restaurant.RestaurantTests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="test-method">
+                <span class="method-name">verifyLoginButton</span>
+                <span class="method-start">1928 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginSuccessfully</span>
+                <span class="method-start">2026 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">invalidLogin</span>
+                <span class="method-start">2943 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Restaurant.RestaurantTests.RestaurantHomePageTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyTitle</span>
+                <span class="method-start">3045 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyURL</span>
+                <span class="method-start">3074 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyHomeSection</span>
+                <span class="method-start">3096 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFoodMenu</span>
+                <span class="method-start">3137 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyIncorrectTitle</span>
+                <span class="method-start">3171 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Restaurant.RestaurantTests.FoodMenuTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyFoodCards</span>
+                <span class="method-start">3202 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFoodInformation</span>
+                <span class="method-start">3229 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFoodPrices</span>
+                <span class="method-start">3356 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyAddToCartButtons</span>
+                <span class="method-start">3387 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Restaurant.RestaurantTests.RestaurantEndToEndTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">prepareTest</span>
+                <span class="method-start">3424 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAddSingleFoodToCart</span>
+                <span class="method-start">3974 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">prepareTest</span>
+                <span class="method-start">4277 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAddMultipleFoodToCart</span>
+                <span class="method-start">4788 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">prepareTest</span>
+                <span class="method-start">5388 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCartTotal</span>
+                <span class="method-start">5716 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">prepareTest</span>
+                <span class="method-start">6090 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyRemoveFoodFromCart</span>
+                <span class="method-start">6531 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">prepareTest</span>
+                <span class="method-start">6943 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyClearCart</span>
+                <span class="method-start">7363 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Restaurant.RestaurantTests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">close</span>
+                <span class="method-start">7845 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

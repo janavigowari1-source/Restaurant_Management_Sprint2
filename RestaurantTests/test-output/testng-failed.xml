@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Restaurant Automation Testing]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Restaurant Website Tests(failed)">
+    <classes>
+      <class name="com.Restaurant.RestaurantTests.RestaurantEndToEndTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="prepareTest"/>
+          <include name="verifyClearCart"/>
+          <include name="close"/>
+          <include name="verifyRemoveFoodFromCart"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.RestaurantEndToEndTest -->
+      <class name="com.Restaurant.RestaurantTests.RestaurantHomePageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="close"/>
+          <include name="verifyIncorrectTitle"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.RestaurantHomePageTest -->
+      <class name="com.Restaurant.RestaurantTests.LoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="close"/>
+          <include name="invalidLogin"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.LoginTest -->
+    </classes>
+  </test> <!-- Restaurant Website Tests(failed) -->
+</suite> <!-- Failed suite [Restaurant Automation Testing] -->

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.Restaurant.RestaurantTests.FoodMenuTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyFoodPrices"/>
+          <include name="close"/>
+          <include name="verifyAddToCartButtons"/>
+          <include name="verifyFoodCards"/>
+          <include name="verifyFoodInformation"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.FoodMenuTest -->
+      <class name="com.Restaurant.RestaurantTests.OrderValidationTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyLoginButton"/>
+          <include name="emailDataTest"/>
+          <include name="close"/>
+          <include name="verifyIncorrectOrderMessage"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.OrderValidationTest -->
+      <class name="com.Restaurant.RestaurantTests.RestaurantEndToEndTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyClearCart"/>
+          <include name="close"/>
+          <include name="verifyRemoveFoodFromCart"/>
+          <include name="verifyAddFoodToCart"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.RestaurantEndToEndTest -->
+      <class name="com.Restaurant.RestaurantTests.RestaurantHomePageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyFoodMenu"/>
+          <include name="verifyHomeSection"/>
+          <include name="close"/>
+          <include name="verifyTitle"/>
+          <include name="verifyIncorrectTitle"/>
+          <include name="verifyURL"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.RestaurantHomePageTest -->
+      <class name="com.Restaurant.RestaurantTests.CustomerDetailsTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="enterCustomerPassword"/>
+          <include name="verifyRegistrationForm"/>
+          <include name="enterCustomerName"/>
+          <include name="close"/>
+          <include name="enterCustomerEmail"/>
+        </methods>
+      </class> <!-- com.Restaurant.RestaurantTests.CustomerDetailsTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
